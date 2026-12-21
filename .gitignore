@@ -5,3 +5,4 @@
 /docs
 secrets.env
 TASK.md
+*.env*
